@@ -1,5 +1,6 @@
 - Base Station
   - A laptop connected to the sub which runs GUI applications, teleop, and other misc. human interfaces
+  - [More info](https://gitlab.eecs.umich.edu/mrobosub/mrobosub/-/wikis/Base-Station-FAQ)
 - Brain
   - The primary computer in the sub which runs the high level control logic and issues commands to the other computers
 - Companion
