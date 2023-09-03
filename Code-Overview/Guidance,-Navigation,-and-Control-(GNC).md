@@ -1,1 +1,0 @@
-Responsible for taking movement commands from planning and calculating controls for the components to make the movement happen. 
