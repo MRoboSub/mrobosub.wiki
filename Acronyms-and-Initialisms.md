@@ -4,5 +4,8 @@
 - GNC: Guidance Navigation and Control
 - HAL: Hardware Abstraction Layer
   - The software which binds low level control to higher level APIs
+- PID: Proportional-Integral-Derivative
+  - A feedback controller used to control an output in order to receive some value of input
+  - https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller
 - ROS: Robot Operating System
 - TDR: Technical Design Report
