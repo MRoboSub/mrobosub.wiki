@@ -1,6 +1,5 @@
 - Brain
   - The primary computer in the sub which runs the high level control logic and issues commands to the other computers
-  - Usually a Jetson, might be a Raspberry Pi
 - DOF: Degree of Freedom
   - ![image](uploads/d5a86de009d2cf02ca74dc8a792682ad/image.png)
 - ESC: Electronic Speed Controller
