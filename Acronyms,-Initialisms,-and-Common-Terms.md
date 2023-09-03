@@ -1,12 +1,21 @@
+- Base Station
+  - A laptop connected to the sub which runs GUI applications, teleop, and other misc. human interfaces
 - Brain
   - The primary computer in the sub which runs the high level control logic and issues commands to the other computers
+- Companion
+  - A secondary computer in the sub which interfaces with the Pixhawk
 - DOF: Degree of Freedom
   - ![image](uploads/d5a86de009d2cf02ca74dc8a792682ad/image.png)
 - ESC: Electronic Speed Controller
   - Used on the sub to convert PWM signals sent by the FCU to 3-phase AC current to control the motors
 - FCU: Flight Control Unit (Flight Controller)
+  - Takes input of desired velocity and converts it to motor outputs
 - GNC: Guidance Navigation and Control
 - HAL: Hardware Abstraction Layer
   - The software which binds low level control to higher level APIs
+- Pixhawk
+  - The current FCU in the submarine
 - ROS: Robot Operating System
 - TDR: Technical Design Report
+- Teleop: Tele-operation
+  - The program used to allow a human to control the sub, currently with a video game controller
