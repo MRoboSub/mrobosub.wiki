@@ -1,1 +1,2 @@
 - Have a question? Ask it here: [Robosub Question Form](https://docs.google.com/forms/d/11I2vk0Kx36TvgLt-m_kjNpi411IydGG68iOldNgJafE/viewform)
+  - Questions are recorded on [this sheet](https://docs.google.com/spreadsheets/d/1wsgYaZaHzGTP1crqCs-Rv7oblNi1ZzazArf4R_Gmcfo/). Check this often so that questions aren't left unanswered. And remember to add the question/answer to this wiki once it's answered!
