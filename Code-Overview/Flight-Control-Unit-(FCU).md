@@ -1,1 +1,0 @@
-FCU stands for Flight Control Unit. 
