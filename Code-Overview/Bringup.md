@@ -1,1 +1,0 @@
-Entrypoint for handling launching all submarine operations
