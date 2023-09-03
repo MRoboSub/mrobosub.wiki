@@ -1,3 +1,1 @@
-- To ask questions to be put on the FAQ: See [Google Form]()
-
-[[_TOC_]]
+- Have a question? Ask it here: [Robosub Question Form](https://docs.google.com/forms/d/11I2vk0Kx36TvgLt-m_kjNpi411IydGG68iOldNgJafE/viewform)
