@@ -1,3 +1,8 @@
-- FCU: Flight Control Unit
+- API: Application Programming Interface
+  - Generally used to describe the set of functions/interfaces used to connect different pieces of software
+- FCU: Flight Control Unit (Flight Controller)
 - GNC: Guidance Navigation and Control
+- HAL: Hardware Abstraction Layer
+  - The software which binds low level control to higher level APIs
+- ROS: Robot Operating System
 - TDR: Technical Design Report
