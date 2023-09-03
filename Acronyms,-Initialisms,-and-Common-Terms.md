@@ -1,3 +1,4 @@
+- AHRS: Attitude and Heading Reference System
 - Base Station
   - A laptop connected to the sub which runs GUI applications, teleop, and other misc. human interfaces
   - [More info](https://gitlab.eecs.umich.edu/mrobosub/mrobosub/-/wikis/Base-Station-FAQ)
