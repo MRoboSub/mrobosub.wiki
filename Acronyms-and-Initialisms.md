@@ -1,4 +1,5 @@
 - DOF: Degree of Freedom
+  - ![image](uploads/d5a86de009d2cf02ca74dc8a792682ad/image.png)
 - ESC: Electronic Speed Controller
   - Used on the sub to convert PWM signals sent by the FCU to 3-phase AC current to control the motors
 - FCU: Flight Control Unit (Flight Controller)
