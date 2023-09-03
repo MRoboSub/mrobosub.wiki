@@ -1,4 +1,5 @@
 - AHRS: Attitude and Heading Reference System
+  - A gyroscope and magnetometer used to measure the sub's attitude and heading
 - Base Station
   - A laptop connected to the sub which runs GUI applications, teleop, and other misc. human interfaces
   - [More info](https://gitlab.eecs.umich.edu/mrobosub/mrobosub/-/wikis/Base-Station-FAQ)
