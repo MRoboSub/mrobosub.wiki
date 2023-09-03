@@ -1,5 +1,3 @@
-- API: Application Programming Interface
-  - Generally used to describe the set of functions/interfaces used to connect different pieces of software
 - DOF: Degree of Freedom
 - ESC: Electronic Speed Controller
   - Used on the sub to convert PWM signals sent by the FCU to 3-phase AC current to control the motors
@@ -7,11 +5,5 @@
 - GNC: Guidance Navigation and Control
 - HAL: Hardware Abstraction Layer
   - The software which binds low level control to higher level APIs
-- PID: Proportional-Integral-Derivative
-  - A feedback controller used to control an output in order to receive some value of input
-  - https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller
-- POV: Point of View
-- PWM: Pulse Width Modulation
-  - A format to send "percent output"-type control signals over wires
 - ROS: Robot Operating System
 - TDR: Technical Design Report
