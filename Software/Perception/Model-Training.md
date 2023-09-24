@@ -1,4 +1,4 @@
-Scripts are in the [mrobosub_ml ](https://gitlab.eecs.umich.edu/mrobosub/mrobosub_ml)repo
+Processing scripts are in the [mrobosub_ml ](https://gitlab.eecs.umich.edu/mrobosub/mrobosub_ml)repo
 
 * Use VideoToImages.py to turn GoPro videos into images
   * usage: python3 VideoToImages.py PATHTOVIDEOFILE \[wb\]
@@ -6,3 +6,5 @@ Scripts are in the [mrobosub_ml ](https://gitlab.eecs.umich.edu/mrobosub/mrobosu
 * Use LabelBox to generate a JSON file for training
 * Use LabelAndPartition.py to turn JSON file into image (png files, moves original image files) and label (.txt files) path
   * usage: python3 generateTrainingFiles.py \[JSONFILE\]
+
+Training runs on HPC Cluster, scripts are in [HPC Cluster Slurm Submission Scripts](https://gitlab.eecs.umich.edu/mrobosub/hpc-cluster-slurm-submission-scripts)
