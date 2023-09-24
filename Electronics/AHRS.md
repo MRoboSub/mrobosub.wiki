@@ -34,7 +34,7 @@ one article said that accelerometers and gyroscopes were too variable, so they u
 
 #### 9/24
 tried to recalibrate sensor using these posts from the sparton website:
-[link 1](https://www.spartonnavex.com/in-field-calibration-2/)
+[link 1](https://www.spartonnavex.com/in-field-calibration-2/)  
 [link 2](https://www.sparton.com/products/inertial-sensors/)
 
 began reading entire set-up guide, left off at page [six](https://www.spartonnavex.com/wp-content/uploads/2023/02/AHRS-M1-Integration-Guide.pdf)
