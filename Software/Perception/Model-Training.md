@@ -8,3 +8,12 @@ Processing scripts are in the [mrobosub_ml ](https://gitlab.eecs.umich.edu/mrobo
   * usage: python3 generateTrainingFiles.py \[JSONFILE\]
 
 Training runs on HPC Cluster, scripts are in [HPC Cluster Slurm Submission Scripts](https://gitlab.eecs.umich.edu/mrobosub/hpc-cluster-slurm-submission-scripts)
+
+* Run setup.sh
+  * "USAGE: ./setup.sh \[training data git url\] \[test data git url\]"
+  * Clones yolo repo
+  * Clones dataset repo
+  * Setup Venv for training
+* Edit Parameters.txt for training params
+* Run ./sbatch.sh & to submit job
+* More details in the repo README
