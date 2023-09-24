@@ -1,4 +1,19 @@
 ## Drift Tests
+*access via sub computer:
+navigate to /mrobosub/mrobosub_localization/src
+run: 
+me
+roslaunch mrobosub_localization localization.launch
+in another terminal: 
+me
+roslaunch sparton_ahrs8_driver ahrs-8.launch
+in another terminal: (outputs data)
+rostopic echo /pose/yaw
+
+to check for ttyUSB0
+ls /dev
+
+*to sign into sparton, ask katie*
 
 Tested the AHRS locally on land and noticed drift.
 
@@ -16,3 +31,8 @@ may also need to reset angles of mounting ([link](https://manualzz.com/doc/72145
 glacier navigation study using AHRS: [link](https://www.sciencedirect.com/science/article/pii/S0165232X15002852)
 
 one article said that accelerometers and gyroscopes were too variable, so they used AHRS to minimize drifting, which is ironic given our issue: [link](https://arxiv.org/ftp/arxiv/papers/1810/1810.00189.pdf)
+
+#### 9/24
+tried to recalibrate sensor
+[link](https://www.spartonnavex.com/in-field-calibration-2/) to sparton website
+
