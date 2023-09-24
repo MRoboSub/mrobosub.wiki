@@ -1,6 +1,6 @@
 - ml_srv\_node.py
   - Main node for ML
-  - Loads model
+  - Loads model (you might need to pip3 install -r requirements.txt located in the yolo folder to do this)
   - Creates service for each of the 6 objects (’object_position/{name}’)
     - Returns most recent object position
     - Structure of ObjectPosition:
