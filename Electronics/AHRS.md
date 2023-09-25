@@ -1,17 +1,26 @@
 ## Drift Tests
 *access via sub computer:
-navigate to /mrobosub/mrobosub_localization/src
+navigate to `/mrobosub/mrobosub_localization/src`
 run: 
+```
 me
 roslaunch mrobosub_localization localization.launch
+```
 in another terminal: 
+```
 me
 roslaunch sparton_ahrs8_driver ahrs-8.launch
+```
 in another terminal: (outputs data)
+```
+me
 rostopic echo /pose/yaw
+```
 
-to check for ttyUSB0
+to check for `ttyUSB0`
+```
 ls /dev
+```
 
 *to sign into sparton, ask katie*
 
