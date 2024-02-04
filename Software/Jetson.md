@@ -1,6 +1,9 @@
+
+# Boot options
+
 The jetson now has 2 boot options. You can use the old SD card labeled as Xavier backup or the new, faster(?), boot option. Default will be the new faster method.
 
-# To switch to the old boot: 
+## To switch to the old boot: 
 
 Plug the sd card into the SD card slot on the carrier board.
 
@@ -16,7 +19,7 @@ You will then edit the line with APPEND change `root=/dev/mmcblk0p1` to `root=/d
 
 Reboot and you will now be booted into the SD card
 
-# Switching back to internal memory boot
+## Switching back to internal memory boot
 
 Run `df -h`. If you do not see the internal memory launch disk and mount the 16gb `sd card reader`
 
