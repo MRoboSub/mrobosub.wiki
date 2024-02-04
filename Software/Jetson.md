@@ -57,8 +57,6 @@ sudo udevadm control --reload-rules && udevadm trigger
 ```
 
 The camera will now be available under `/dev/botcam`
-```
-
 
 # Boot options
 
