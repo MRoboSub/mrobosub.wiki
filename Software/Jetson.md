@@ -1,4 +1,56 @@
-# Setup
+# Flashing
+
+These steps outline how to flash the Jetson. This should only be done when using a new carrier board, or something is significantly wrong with the current Jetson. This will flash both the OS and the Jetson SDK (CUDA, etc). 
+
+## Prerequisites
+
+This guide assumes you are using a Jetson Xavier NX with the reComputer J202 carrier board, though in theory this should also work for similar carrier boards. It is also required that the carrier board has a M.2 Key M SSD installed (Seeed Studio recommends you buy their SSD for maximal compatibility with their carrier board). The OS will be flashed on the SSD; this is necessary because the Jetson's internal storage has little free space.
+
+## Initial flash
+
+First we flash the OS to the internal storage of the Jetson, and later we will move it to the SSD.
+
+Follow the [Seeed Studio flashing guide](https://wiki.seeedstudio.com/reComputer_J2021_J202_Flash_Jetpack/) for how to put the Jetson in recovery mode and flash it with the Jetson SDK Manager.
+
+In Step 01 on the Jetson SDK Manager, choose Jetpack 5.02, as this installs Ubuntu 20.04 which is the most compatible with ROS Noetic.
+
+In Step 02, only select "Jetson OS", and deselect "Jetson SDK Components". We only want to flash the OS at this stage, as the SDK components will likely not fit on the small internal storage.
+
+Proceed with flashing. Once complete, take the Jetson out of recovery mode, reboot, and connect a monitor, keyboard, and mouse to it to log in.
+
+## Booting from the SSD
+
+Once you log in to the Jetson, we will now copy the root file system (rootfs) to the SSD, and then configure the Jetson to boot from the SSD instead of the internal storage.
+
+Clone the [`rootOnNVMe` repository](https://github.com/jetsonhacks/rootOnNVMe) onto the Jetson. If you do not have internet access on the Jetson set up, you can copy the repository to it from the host machine. To do so, connect the ethernet and use `scp` (you will probably need to set the IP address on the Jetson as well).
+
+Format the SSD as EXT4. You can do this through the "Disk" program on the Jetson (make sure you format the correct device). After formatting, follow the steps on the `rootOnNVMe` repository to copy the rootfs and switch boot to the SSD (basically just run `./copy-rootfs-ssd.sh` and then `./setup-service.sh`).
+
+Once finished, reboot the Jetson. You should still be able to log in using the monitor. Run `df -H` to confirm that the root file system is now on the large SSD (look for the line that is mounted on `/`; this is the root file system, and it should be roughly the same size as the SSD).
+
+## Installing the Jetson SDK
+
+Now that the root file system is on the sufficiently large SSD, we can install the Jetson SDK. This is needed to use CUDA and other tools.
+
+Boot up the Jetson but do not put it into recovery mode. Connect it to the host and open the Jetson SDK Manager once again.
+
+In Step 02 on the Jetson SDK Manager, only select "Jetson SDK Components", and deselect "Jetson OS", since we already flashed the OS and now just want to install the SDK.
+
+In Step 03, choose to connect to the Jetson over Ethernet rather than USB. You will need to connect the Jetson to the host via Ethernet, and enter the Jetson's IP address in the prompt.
+
+Proceed with installation. Once complete, you can run `nvcc --version` on the Jetson to confirm that CUDA is now installed.
+
+## Installing `pytorch`
+
+Now that CUDA is installed, we can install and use pytorch.
+
+The official Jetson docs has a [guide on installing pytorch](https://docs.nvidia.com/deeplearning/frameworks/install-pytorch-jetson-platform/index.html#prereqs-install). This should work, however the example URL for the `.whl` is not correct. Since we are on Jetpack 5.02, we need a URL with `/v502/` in the path. Change the URL to a suitable URL, and then proceed with the installation instructions.
+
+To confirm that pytorch installed successfully, you can enter a Python interpreter with `python3` and then try `import torch`.
+
+# System Setup
+
+This guide is for setting up key components on a Jetson that has already been flashed.
 
 ### Bringup
 
@@ -58,7 +110,7 @@ sudo udevadm control --reload-rules && udevadm trigger
 
 The camera will now be available under `/dev/botcam`
 
-# Boot options
+# Boot options [old]
 
 The jetson now has 2 boot options. You can use the old SD card labeled as Xavier backup or the new, faster(?), boot option. Default will be the new faster method.
 
@@ -88,7 +140,7 @@ You will then edit the line with APPEND change `root=/dev/mmcblk1p1` to `root=/d
 
 Reboot and you will now be booted into the internal memory
 
-# Reflashing the Jetson
+# Reflashing the Jetson [old]
 
 https://wiki.seeedstudio.com/reComputer_A205_Flash_System/
 
