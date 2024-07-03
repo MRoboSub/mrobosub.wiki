@@ -44,9 +44,16 @@ Proceed with installation. Once complete, you can run `nvcc --version` on the Je
 
 Now that CUDA is installed, we can install and use pytorch.
 
-The official Jetson docs has a [guide on installing pytorch](https://docs.nvidia.com/deeplearning/frameworks/install-pytorch-jetson-platform/index.html#prereqs-install). This should work, however the example URL for the `.whl` is not correct. Since we are on Jetpack 5.02, we need a URL with `/v502/` in the path. Change the URL to a suitable URL, and then proceed with the installation instructions.
+The official Jetson docs has a [guide on installing pytorch](https://docs.nvidia.com/deeplearning/frameworks/install-pytorch-jetson-platform/index.html#prereqs-install), however we will need a few modifications to it for our purposes. For us, the provided URL for the `.whl` is not correct; since we are on Jetpack 5.02, we need a URL with `/v502/` in the path. Also, to use vision models, we probably also need to install `torchvision` at the same time.
 
-To confirm that pytorch installed successfully, you can enter a Python interpreter with `python3` and then try `import torch`.
+```bash
+export TORCH_INSTALL=path/to/torch-2.2.0a0+81ea7a4+nv23.12-cp38-cp38-linux_aarch64.whl
+pip install --no-cache $TORCH_INSTALL torchvision
+```
+
+> __NOTE:__ It is important that we install both `torch` and `torchvision` using the same command like this because it allows the correct version of `torchvision` corresponding to the version of `torch` to be found. If we tried just installing `torch` first, and then separately installing `torchvision` with `pip install torchvision`, this would replace our `torch` version and install the newest version of `torchvision`, which is not what we want.
+
+To confirm that pytorch installed successfully, you can enter a Python interpreter with `python3` and then try `import torch` and `import torchvision`.
 
 # System Setup
 
@@ -109,6 +116,10 @@ sudo udevadm control --reload-rules && udevadm trigger
 ```
 
 The camera will now be available under `/dev/botcam`
+
+### YoloV5 setup
+
+The `yolov5` repository is provided as a git submodule in `mrobosub_perception/yolov5`. Run `pip install -r requirements.txt` in this folder. Unfortunately this may replace `torch` and `torchvision` with incorrect versions; if so, repeat the steps for installing pytorch. You can probably get around this by removing the lines for `torch` and `torchvision` in the `requirements.txt` before installing.
 
 # Boot options [old]
 
