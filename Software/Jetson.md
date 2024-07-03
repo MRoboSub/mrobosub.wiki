@@ -1,6 +1,6 @@
 # Flashing
 
-These steps outline how to flash the Jetson. This should only be done when using a new carrier board, or something is significantly wrong with the current Jetson. This will flash both the OS and the Jetson SDK (CUDA, etc). 
+These steps outline how to flash the Jetson. This should only be done when using a new carrier board, or something is significantly wrong with the current Jetson. This will flash both the OS and the Jetson SDK (CUDA, etc).
 
 ## Prerequisites
 
@@ -49,11 +49,11 @@ The official Jetson docs has a [guide on installing pytorch](https://docs.nvidia
 With these corrections, we can install pytorch with the following commands:
 
 ```bash
-$ export TORCH_INSTALL=https://developer.download.nvidia.com/compute/redist/jp/v502/pytorch/torch-1.13.0a0+d0d6b1f2.nv22.09-cp38-cp38-linux_aarch64.whl
+$ export TORCH_INSTALL=https://developer.download.nvidia.com/compute/redist/jp/v502/pytorch/torch-1.13.0a0+936e9305.nv22.11-cp38-cp38-linux_aarch64.whl
 $ pip install --no-cache $TORCH_INSTALL torchvision
 ```
 
-> __NOTE:__ It is important that we install both `torch` and `torchvision` using the same command like this because it allows the correct version of `torchvision` corresponding to the version of `torch` to be found. If we tried just installing `torch` first, and then separately installing `torchvision` with `pip install torchvision`, this would replace our `torch` version and install the newest version of `torchvision`, which is not what we want.
+> **NOTE:** It is important that we install both `torch` and `torchvision` using the same command like this because it allows the correct version of `torchvision` corresponding to the version of `torch` to be found. If we tried just installing `torch` first, and then separately installing `torchvision` with `pip install torchvision`, this would replace our `torch` version and install the newest version of `torchvision`, which is not what we want.
 
 To confirm that pytorch installed successfully, you can enter a Python interpreter with `python3` and then try `import torch` and `import torchvision`.
 
@@ -99,13 +99,13 @@ $ sudo apt install rpi.gpio-common
 
 In `/etc/udev/rules.d`, add a file named `25-myvideorules.rules` with the following content
 
-```plaintext
+```
 SUBSYSTEM=="video4linux", ATTRS{name}=="H264 USB Camera: USB Camera", ATTRS{index}=="0", SYMLINK+="botcam"
 ```
 
 If the name of the camera is different, find it by running
 
-```plaintext
+```
 udevadm info -a -p $(udevadm info -q path -p /class/video4linux/video0)
 ```
 
@@ -113,7 +113,7 @@ Where `video0` is the capture device name under `/dev` (for example, `/dev/video
 
 Then restart or run
 
-```plaintext
+```
 sudo udevadm control --reload-rules && udevadm trigger
 ```
 
@@ -123,7 +123,7 @@ The camera will now be available under `/dev/botcam`
 
 The `yolov5` repository is provided as a git submodule in `mrobosub_perception/yolov5`. Run `pip install -r requirements.txt` in this folder. Unfortunately this may replace `torch` and `torchvision` with incorrect versions; if so, repeat the steps for installing pytorch. You can probably get around this by removing the lines for `torch` and `torchvision` in the `requirements.txt` before installing.
 
-# Boot options [old]
+# Boot options \[old\]
 
 The jetson now has 2 boot options. You can use the old SD card labeled as Xavier backup or the new, faster(?), boot option. Default will be the new faster method.
 
@@ -153,7 +153,7 @@ You will then edit the line with APPEND change `root=/dev/mmcblk1p1` to `root=/d
 
 Reboot and you will now be booted into the internal memory
 
-# Reflashing the Jetson [old]
+# Reflashing the Jetson \[old\]
 
 https://wiki.seeedstudio.com/reComputer_A205_Flash_System/
 
