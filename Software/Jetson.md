@@ -46,9 +46,11 @@ Now that CUDA is installed, we can install and use pytorch.
 
 The official Jetson docs has a [guide on installing pytorch](https://docs.nvidia.com/deeplearning/frameworks/install-pytorch-jetson-platform/index.html#prereqs-install), however we will need a few modifications to it for our purposes. For us, the provided URL for the `.whl` is not correct; since we are on Jetpack 5.02, we need a URL with `/v502/` in the path. Also, to use vision models, we probably also need to install `torchvision` at the same time.
 
+With these corrections, we can install pytorch with the following commands:
+
 ```bash
-export TORCH_INSTALL=path/to/torch-2.2.0a0+81ea7a4+nv23.12-cp38-cp38-linux_aarch64.whl
-pip install --no-cache $TORCH_INSTALL torchvision
+$ export TORCH_INSTALL=https://developer.download.nvidia.com/compute/redist/jp/v502/pytorch/torch-1.13.0a0+d0d6b1f2.nv22.09-cp38-cp38-linux_aarch64.whl
+$ pip install --no-cache $TORCH_INSTALL torchvision
 ```
 
 > __NOTE:__ It is important that we install both `torch` and `torchvision` using the same command like this because it allows the correct version of `torchvision` corresponding to the version of `torch` to be found. If we tried just installing `torch` first, and then separately installing `torchvision` with `pip install torchvision`, this would replace our `torch` version and install the newest version of `torchvision`, which is not what we want.
