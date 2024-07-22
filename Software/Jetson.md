@@ -91,7 +91,7 @@ $ chmod o+rw /dev/gpiomem
 To permanently allow this
 
 ```bash
-$ sudo usermod -a -G dialout pi
+$ sudo usermod -a -G dialout <username>
 $ sudo apt install rpi.gpio-common
 ```
 
