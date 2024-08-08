@@ -57,6 +57,14 @@ $ pip install --no-cache $TORCH_INSTALL torchvision
 
 To confirm that pytorch installed successfully, you can enter a Python interpreter with `python3` and then try `import torch` and `import torchvision`.
 
+### Torch on the Nano
+
+If you are using the Nano for some reason, you might run into a lib issue when running yolov5. This might help
+
+```
+export LD_PRELOAD=/usr/lib/aarch64-linux-gnu/libgomp.so.1
+```
+
 # System Setup
 
 This guide is for setting up key components on a Jetson that has already been flashed.
