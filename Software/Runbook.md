@@ -31,6 +31,8 @@ To summarize, the main computers are:
 - The PixHawk - a flight controller that controls the motor and has a big blue light telling you if the sub is armed/disarmed
 - The base station - a laptop used to talk to the sub's network over a tether
 
+![computers_in_sub.drawio](uploads/dbf9f5dec65ee3a19341db042e549fb5/computers_in_sub.drawio.png)
+
 # Connecting to the sub
 
 First turn the sub on. It takes a few minutes for the computers to turn on and start all the code, so you may need to wait a bit before you can connect.
