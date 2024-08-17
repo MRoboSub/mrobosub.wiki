@@ -1,1 +1,1 @@
-[Common Terms](Acronyms,-Initialisms,-and-Common-Terms.md)
+[Common Terms](Acronyms,-Initialisms,-and-Common-Terms)
