@@ -2,10 +2,10 @@
 [Competition Overview](Competition-Overview)
 <details><summary>Electronics</summary>
 
-    [AHRS](AHRS)
+[AHRS](AHRS)
 
-    [E Stop](E-Stop)
+[E Stop](E-Stop)
 
-    [Submarine Essentials](Submarine-Essentials)
+[Submarine Essentials](Submarine-Essentials)
 
 </details>
