@@ -8,6 +8,8 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp; [E Stop](E-Stop)
 
+&nbsp; &nbsp; &nbsp; &nbsp; [DVL](DVL)
+
 &nbsp; &nbsp; &nbsp; &nbsp; [Submarine Essentials](Submarine-Essentials)
 </details>
 
