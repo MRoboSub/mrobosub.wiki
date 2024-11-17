@@ -69,6 +69,30 @@ export LD_PRELOAD=/usr/lib/aarch64-linux-gnu/libgomp.so.1
 
 This guide is for setting up key components on a Jetson that has already been flashed.
 
+### Shutdown
+
+Some of the scripts require the `jetson` user to run the `/sbin/shutdown` command without needing authentication. To do this, first add a shutdown group using
+
+```
+$ sudo groupadd shutdown
+```
+
+Then, add the `jetson` user to the `shutdown` group by running 
+
+```
+$ sudo vim /etc/group
+```
+
+Add scrolling to the line starting with `shutdown`, simply adding `jetson` to the end. The line should look something like `shutdown:x:NNN:jetson` where `NNN` is some number.
+
+Then, we need to allow the `shutdown` group privileges to run the `sbin/shutdown` command from root, by running `visudo` and adding the following line to the file
+
+```
+%shutdown ALL=(root) NOPASSWD: /sbin/shutdown
+```
+
+Now the `jetson` user can run `sudo shutdown ...` and not need to enter a password.
+
 ### Bringup
 
 Use the `robot_upstart` package to run a launch file on boot
