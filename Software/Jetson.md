@@ -8,6 +8,9 @@ Add steps (netplan, openssh-server)
 ## Installing ROS and Setting Up Workspace
 To install ROS follow the ROS installation guide on http://wiki.ros.org/noetic/Installation/Ubuntu and http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment. Note we use Catkin build as our build tool not catkin_make, if you get an error saying that Catkin is not a command you will need to also install sudo apt install python3-catkin-tools.
 
+## Additional Fixes
+You may need to update symlink that the python command uses, you can check the version of this python by doing ```python --version```, if this gives a version that is not our current (our current version is 3.8.10) then you will need to change this. You can also check ```python3 --version``` if this matches then you can simply change the symlink of the python command. To do this do the following commands ```which python``` ```sudo rm {output of which python}```, ```sudo ln -s {output of which python3}```, this should now set the python version to 3.8.10.
+
 # Flashing
 
 These steps outline how to flash the Jetson. This should only be done when using a new carrier board, or something is significantly wrong with the current Jetson. This will flash both the OS and the Jetson SDK (CUDA, etc).
