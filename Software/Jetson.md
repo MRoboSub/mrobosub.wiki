@@ -11,6 +11,8 @@ To install ROS follow the ROS installation guide on http://wiki.ros.org/noetic/I
 ## Additional Fixes
 You may need to update symlink that the python command uses, you can check the version of this python by doing ```python --version```, if this gives a version that is not our current (our current version is 3.8.10) then you will need to change this. You can also check ```python3 --version``` if this matches then you can simply change the symlink of the python command. To do this do the following commands ```which python``` ```sudo rm {output of which python}```, ```sudo ln -s {output of which python3}```, this should now set the python version to 3.8.10.
 
+You will also have to clone the YOLO_v5 repository into the YOLO_v5 folder in the mrobosub_perception package, you can find this repo linked through the github.
+
 # Flashing
 
 These steps outline how to flash the Jetson. This should only be done when using a new carrier board, or something is significantly wrong with the current Jetson. This will flash both the OS and the Jetson SDK (CUDA, etc).
@@ -63,7 +65,7 @@ With these corrections, we can install pytorch with the following commands:
 
 ```bash
 $ export TORCH_INSTALL=https://developer.download.nvidia.com/compute/redist/jp/v502/pytorch/torch-1.13.0a0+936e9305.nv22.11-cp38-cp38-linux_aarch64.whl
-$ pip install --no-cache $TORCH_INSTALL torchvision
+$ pip install --no-cache $TORCH_INSTALL torchvision==0.14
 ```
 
 > **NOTE:** It is important that we install both `torch` and `torchvision` using the same command like this because it allows the correct version of `torchvision` corresponding to the version of `torch` to be found. If we tried just installing `torch` first, and then separately installing `torchvision` with `pip install torchvision`, this would replace our `torch` version and install the newest version of `torchvision`, which is not what we want.
