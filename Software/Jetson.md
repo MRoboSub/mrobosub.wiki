@@ -13,6 +13,8 @@ You may need to update symlink that the python command uses, you can check the v
 
 You will also have to clone the YOLO_v5 repository into the YOLO_v5 folder in the mrobosub_perception package, you can find this repo linked through the github.
 
+You will also need to install the PID implementation that we use which you can find here http://wiki.ros.org/pid and can download via ```sudo apt-get install ros-noetic-pid```.
+
 # Flashing
 
 These steps outline how to flash the Jetson. This should only be done when using a new carrier board, or something is significantly wrong with the current Jetson. This will flash both the OS and the Jetson SDK (CUDA, etc).
