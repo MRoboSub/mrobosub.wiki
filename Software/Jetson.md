@@ -1,3 +1,13 @@
+# Post OS Flash Setup
+These steps outline what you should do to setup the jetson after you have flashed it with a blank OS, ex. if you just flashed Linux and Jetson SDK onto a new ssd. 
+
+## Setup IP
+Once the Jetson is flashed you will need to setup a permanent IP address for it and SSH before you are able to connect to it from the base station, for these steps you will need to plug the Jetson into a monitor with a keyboard and mouse.
+Add steps (netplan, openssh-server)
+
+## Installing ROS and Setting Up Workspace
+To install ROS follow the ROS installation guide on http://wiki.ros.org/noetic/Installation/Ubuntu and http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment. Note we use Catkin build as our build tool not catkin_make, if you get an error saying that Catkin is not a command you will need to also install sudo apt install python3-catkin-tools.
+
 # Flashing
 
 These steps outline how to flash the Jetson. This should only be done when using a new carrier board, or something is significantly wrong with the current Jetson. This will flash both the OS and the Jetson SDK (CUDA, etc).
