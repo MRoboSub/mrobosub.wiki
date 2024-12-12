@@ -140,7 +140,7 @@ $ chmod o+rw /dev/gpiomem
 To permanently allow this
 
 ```bash
-$ sudo usermod -a -G dialout <username>
+$ sudo usermod -a -G dialout $USER
 $ sudo apt install rpi.gpio-common
 ```
 
@@ -208,15 +208,6 @@ Reboot and you will now be booted into the internal memory
 git submodule init && git submodule update
 sudo apt install libudev1 libudev-dev v4l-utils
 ln ~/catkin_ws/src/mrobosub/.bash_aliases ~/.bash_aliases
-```
-
-## Allowing access to imu without sudo
-```
-ls -la /dev/ttyACM0
-```
-Will list the user group, then
-```
-sudo usermod -a -G <group> $USER
 ```
 
 # Reflashing the Jetson \[old\]
