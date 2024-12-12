@@ -210,6 +210,15 @@ sudo apt install libudev1 libudev-dev v4l-utils
 ln ~/catkin_ws/src/mrobosub/.bash_aliases ~/.bash_aliases
 ```
 
+## Allowing access to imu without sudo
+```
+ls -la /dev/ttyACM0
+```
+Will list the user group, then
+```
+sudo usermod -a -G <group> $USER
+```
+
 # Reflashing the Jetson \[old\]
 
 https://wiki.seeedstudio.com/reComputer_A205_Flash_System/
