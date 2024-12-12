@@ -202,6 +202,14 @@ You will then edit the line with APPEND change `root=/dev/mmcblk1p1` to `root=/d
 
 Reboot and you will now be booted into the internal memory
 
+# Misc commands (will sort later)
+
+```sh
+git submodule init && git submodule update
+sudo apt install libudev1 libudev-dev v4l-utils
+ln ~/catkin_ws/src/mrobosub/.bash_aliases ~/.bash_aliases
+```
+
 # Reflashing the Jetson \[old\]
 
 https://wiki.seeedstudio.com/reComputer_A205_Flash_System/
