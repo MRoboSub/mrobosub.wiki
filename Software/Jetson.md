@@ -168,6 +168,13 @@ sudo udevadm control --reload-rules && udevadm trigger
 
 The camera will now be available under `/dev/botcam`
 
+### Submodule init
+We use git submodules for yolo and inertial-sense-sdk. Submodules are not cloned when the repo is cloned, so run
+```
+git submodule update --init --recursive
+```
+to download all submodules
+
 ### YoloV5 setup
 
 The `yolov5` repository is provided as a git submodule in `mrobosub_perception/yolov5`. Run `pip install -r requirements.txt` in this folder. Unfortunately this may replace `torch` and `torchvision` with incorrect versions; if so, repeat the steps for installing pytorch. You can probably get around this by removing the lines for `torch` and `torchvision` in the `requirements.txt` before installing.
@@ -205,7 +212,6 @@ Reboot and you will now be booted into the internal memory
 # Misc commands (will sort later)
 
 ```sh
-git submodule init && git submodule update
 sudo apt install libudev1 libudev-dev v4l-utils
 ln ~/catkin_ws/src/mrobosub/.bash_aliases ~/.bash_aliases
 ```
