@@ -7,7 +7,7 @@ Processing scripts are in the [mrobosub_ml](https://github.com/MRoboSub/mrobosub
 * Use LabelAndPartition.py to turn JSON file into image (png files, moves original image files) and label (.txt files) path
   * usage: python3 generateTrainingFiles.py \[JSONFILE\]
 
-Training runs on HPC Cluster, scripts are in [HPC Cluster Slurm Submission Scripts](https://gitlab.eecs.umich.edu/mrobosub/hpc-cluster-slurm-submission-scripts)
+Training runs on HPC Cluster, scripts are in [mrobosub_ml/slurm-scripts](https://github.com/MRoboSub/mrobosub_ml/tree/main/slurm-scripts)
 
 * Run setup.sh
   * "USAGE: ./setup.sh \[training data git url\] \[test data git url\]"
