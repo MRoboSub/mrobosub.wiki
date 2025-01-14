@@ -179,6 +179,8 @@ to download all submodules
 
 The `yolov5` repository is provided as a git submodule in `mrobosub_perception/yolov5`. Run `pip install -r requirements.txt` in this folder. Unfortunately this may replace `torch` and `torchvision` with incorrect versions; if so, repeat the steps for installing pytorch. You can probably get around this by removing the lines for `torch` and `torchvision` in the `requirements.txt` before installing.
 
+Note: it is important that the repo is at git hash `3e55763d45f9c5f8217e4dad5ba1e6c1f42e3bf8`. Using the latest version may result in an error such as `TypeError: 'weights_only' is an invalid keyword argument for Unpickler()`.
+
 # Boot options \[old\]
 
 The jetson now has 2 boot options. You can use the old SD card labeled as Xavier backup or the new, faster(?), boot option. Default will be the new faster method.
