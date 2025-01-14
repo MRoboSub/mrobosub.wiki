@@ -1,4 +1,4 @@
-Processing scripts are in the [mrobosub_ml ](https://gitlab.eecs.umich.edu/mrobosub/mrobosub_ml)repo
+Processing scripts are in the [mrobosub_ml](https://github.com/MRoboSub/mrobosub_ml) repo
 
 * Use VideoToImages.py to turn GoPro videos into images
   * usage: python3 VideoToImages.py PATHTOVIDEOFILE \[wb\]
