@@ -16,4 +16,4 @@ Training runs on HPC Cluster, scripts are in [mrobosub_ml/slurm-scripts](https:/
   * Setup Venv for training
 * Edit Parameters.txt for training params
 * Run ./sbatch.sh & to submit job
-* More details in the repo README
+* More details in the README
