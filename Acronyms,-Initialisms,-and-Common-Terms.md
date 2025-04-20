@@ -5,8 +5,9 @@
   - [More info](https://gitlab.eecs.umich.edu/mrobosub/mrobosub/-/wikis/Base-Station-FAQ)
 - Brain
   - The primary computer in the sub which runs the high level control logic and issues commands to the other computers
-- Companion
-  - A secondary computer in the sub which interfaces with the Pixhawk
+- Companion (Raspberry Pi)
+  - A secondary computer in the sub which interfaces with the Pixhawk (flight controller)
+  - We don't use this anymore because we don't use the Pixhawk anymore
 - DOF: Degree of Freedom
   - ![image](uploads/d5a86de009d2cf02ca74dc8a792682ad/image.png)
 - ESC: Electronic Speed Controller
@@ -16,8 +17,6 @@
 - GNC: Guidance Navigation and Control
 - HAL: Hardware Abstraction Layer
   - The software which binds low level control to higher level APIs
-- Pixhawk
-  - The current FCU in the submarine
 - ROS: Robot Operating System
 - TDR: Technical Design Report
 - Teleop: Tele-operation
