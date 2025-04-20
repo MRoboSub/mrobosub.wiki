@@ -3,7 +3,7 @@
 - Base Station
   - A laptop connected to the sub which runs GUI applications, teleop, and other misc. human interfaces
   - [More info](https://gitlab.eecs.umich.edu/mrobosub/mrobosub/-/wikis/Base-Station-FAQ)
-- Brain (Jetson)
+- Brain (Jetson)[Jetson]
   - The primary computer in the sub which runs the high level control logic and issues commands to the other computers
 - Companion (Raspberry Pi)
   - A secondary computer in the sub which interfaces with the Pixhawk (flight controller). We don't use the Companion or the Pixhawk anymore
@@ -13,6 +13,7 @@
   - Used on the sub to convert PWM signals sent by the FCU to 3-phase AC current to control the motors
 - FCU: Flight Control Unit (Flight Controller)
   - Takes input of desired velocity and converts it to motor outputs
+  - See [Thruster Mixing](Thruster-Mixing) and [Thruster Controller Board](Thruster-Controller-Board)
 - GNC: Guidance Navigation and Control
 - HAL: Hardware Abstraction Layer
   - The software which binds low level control to higher level APIs
