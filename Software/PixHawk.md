@@ -1,3 +1,5 @@
+Update April 2025: We no longer use the PixHawk. This has been replaced by our [Thruster Mixing](https://github.com/MRoboSub/mrobosub/wiki/Thruster-Mixing) code and [Thruster Controller Board](Thruster-Controller-Board).
+
 ## Measuring Yaw
 
 ### Mavros Topic
