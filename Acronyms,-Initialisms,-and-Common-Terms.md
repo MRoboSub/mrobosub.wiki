@@ -13,16 +13,18 @@
   - Used on the sub to convert PWM signals sent by the FCU to 3-phase AC current to control the motors
 - FCU: Flight Control Unit (Flight Controller)
   - Takes input of desired velocity and converts it to motor outputs
-  - See [Thruster Mixing](Thruster-Mixing) and [Thruster Controller Board](Thruster-Controller-Board)
+  - See [[Thruster Mixing]] and [[Thruster Controller Board]]
 - GNC: Guidance Navigation and Control
 - HAL: Hardware Abstraction Layer
   - The software which binds low level control to higher level APIs
 - ROS: Robot Operating System
 - TDR: Technical Design Report
-- [IMU](IMU): Inertial Measurement Unit
+- [[IMU]]: Inertial Measurement Unit
   - Measures our current linear acceleration (in x, y, z directions) and angular velocity
-- [DVL](DVL): Doppler Velocity Logger
+- [[DVL]]: Doppler Velocity Logger
   - Measures our current velocity
 - ZED: Our front-facing camera
+- TAM: Thruster Allocation Matrix
+  - See: [[Thruster Mixing]]
 - Teleop: Tele-operation
   - The program used to allow a human to control the sub, currently with a video game controller
