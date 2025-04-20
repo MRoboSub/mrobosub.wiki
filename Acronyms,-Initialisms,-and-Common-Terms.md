@@ -19,5 +19,10 @@
   - The software which binds low level control to higher level APIs
 - ROS: Robot Operating System
 - TDR: Technical Design Report
+- [IMU](IMU): Inertial Measurement Unit
+  - Measures our current linear acceleration (in x, y, z directions) and angular velocity
+- [DVL](DVL): Doppler Velocity Logger
+  - Measures our current velocity
+- ZED: Our front-facing camera
 - Teleop: Tele-operation
   - The program used to allow a human to control the sub, currently with a video game controller
