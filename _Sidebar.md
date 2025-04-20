@@ -42,11 +42,15 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [Model Training](Model-Training)
 
-&nbsp; &nbsp; &nbsp; &nbsp; [Pixhawk](Pixhawk)
-
 &nbsp; &nbsp; &nbsp; &nbsp; [Runbook](Runbook)
 
 &nbsp; &nbsp; &nbsp; &nbsp; [Thruster Mixing](Thruster-Mixing)
 
 &nbsp; &nbsp; &nbsp; &nbsp; [DVL](DVL)
+</details>
+
+<details><summary>Deprecated</summary>
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Pixhawk](Pixhawk)
+
 </details>
