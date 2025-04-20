@@ -53,4 +53,6 @@
 
 &nbsp; &nbsp; &nbsp; &nbsp; [Pixhawk](Pixhawk)
 
+&nbsp; &nbsp; &nbsp; &nbsp; [Old Thruster Mixing](Old-Thruster-Mixing)
+
 </details>
