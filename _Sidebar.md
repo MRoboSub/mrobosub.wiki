@@ -30,8 +30,6 @@
 
 <details><summary>Software</summary>
 
-&nbsp; &nbsp; &nbsp; &nbsp; [Companion](Companion)
-
 &nbsp; &nbsp; &nbsp; &nbsp; [High Level Diagram](High-Level-Diagram)
 
 &nbsp; &nbsp; &nbsp; &nbsp; [Jetson](Jetson)
@@ -54,5 +52,7 @@
 &nbsp; &nbsp; &nbsp; &nbsp; [Pixhawk](Pixhawk)
 
 &nbsp; &nbsp; &nbsp; &nbsp; [Old Thruster Mixing](Old-Thruster-Mixing)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Companion](Companion)
 
 </details>
