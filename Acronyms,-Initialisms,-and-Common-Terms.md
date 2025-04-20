@@ -6,8 +6,7 @@
 - Brain
   - The primary computer in the sub which runs the high level control logic and issues commands to the other computers
 - Companion (Raspberry Pi)
-  - A secondary computer in the sub which interfaces with the Pixhawk (flight controller)
-  - We don't use this anymore because we don't use the Pixhawk anymore
+  - A secondary computer in the sub which interfaces with the Pixhawk (flight controller). We don't use the Companion or the Pixhawk anymore
 - DOF: Degree of Freedom
   - ![image](uploads/d5a86de009d2cf02ca74dc8a792682ad/image.png)
 - ESC: Electronic Speed Controller
