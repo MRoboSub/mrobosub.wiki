@@ -94,4 +94,4 @@ When you click on the popup you should soon be in a new window where the bottom 
 
 Some tips and tricks I find useful
 * Running `build` in the command line will build all nodes and install them, you should use this instead of colcon directly
-* You may need to run `git pull` and `git push` from your system terminal not the VSCode terminal, if you need to enter a username and password everytime you run a git command this might be the issuehttps://github.com/MRoboSub/mrobosub
+* You may need to run `git pull` and `git push` from your system terminal not the VSCode terminal, if you need to enter a username and password everytime you run a git command this might be the issue
