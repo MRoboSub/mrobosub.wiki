@@ -70,6 +70,7 @@ See, there is a method to our madness. Now that everyone is running on a POSIX c
     ```
     You can put a password on it if you like but you should save it at the default location. Now add this key to your ssh agent
     ```sh
+    eval "$(ssh-agent -s)"
     ssh-add ~/.ssh/id_ed25519
     ```
     Finally print out your key and add it to your GitHub account
