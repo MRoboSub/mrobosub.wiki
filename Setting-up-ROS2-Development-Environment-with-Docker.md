@@ -88,6 +88,7 @@ See, there is a method to our madness. Now that everyone is running on a POSIX c
     ```
 
 1. New step just dropped!! You have to build a docker image. Run ```docker build -t mrobosub/mrobosub2 .``` from the mrobosub directory.  Don't forget the dot (.) at the end of the command.
+If this gives you an error and you're on a Mac, run ```docker buildx build --platform linux/amd64,linux/arm64 -t mrobosub/mrobosub2 .``` instead
 2. VSCode should tell you in the bottom right of the window that you are working in a repository with a devcontainer, you can click the option to reopen in the container.
 If you do not see this popup make sure you have the `Dev Containers` extension installed.
 When you click on the popup you should soon be in a new window where the bottom left says `Dev Container: Michigan RoboSub ...` if not, ask a returning member or send a message in Slack
